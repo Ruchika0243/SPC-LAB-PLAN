@@ -1,0 +1,5 @@
+Write a program to evaluate each of the following equations:
+V = u + at
+S = ut + 1/2at²
+T = 2*a + Vb + 9c
+H = Vb² + p²
